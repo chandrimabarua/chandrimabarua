@@ -1,166 +1,156 @@
-Hi, I'm Chandrima Barua Joty 👋
+# 👋 Hi, I'm Chandrima Barua Joty
 
-React Developer | Aspiring Full-Stack Developer
+### React Developer | Aspiring Full-Stack Developer
 
-<p align="center"><img src="[https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=8A2BE2&center=true&vCenter=true&width=850&lines=Building+Modern+Web+Applications;React+%26+JavaScript+Developer;Learning+Backend+Development;Exploring+Full-Stack+Development;Always+Learning+and+Building](https://readme-typing-svg.herokuapp.com?font=Poppins\&weight=600\&size=24\&duration=3000\&pause=1000\&color=8A2BE2\&center=true\&vCenter=true\&width=850\&lines=Building+Modern+Web+Applications;React+%26+JavaScript+Developer;Learning+Backend+Development;Exploring+Full-Stack+Development;Always+Learning+and+Building)" /></p>
+\<div align="center">
 
-<p align="center"><img src="[https://komarev.com/ghpvc/?username=chandrimabarua&label=Profile+Views&color=8A2BE2&style=for-the-badge](https://komarev.com/ghpvc/?username=chandrimabarua\&label=Profile+Views\&color=8A2BE2\&style=for-the-badge)" /><img src="[https://img.shields.io/github/followers/chandrimabarua?style=for-the-badge&color=8A2BE2&label=Followers](https://img.shields.io/github/followers/chandrimabarua?style=for-the-badge\&color=8A2BE2\&label=Followers)" /><img src="[https://img.shields.io/github/stars/chandrimabarua?style=for-the-badge&color=8A2BE2&label=Stars](https://img.shields.io/github/stars/chandrimabarua?style=for-the-badge\&color=8A2BE2\&label=Stars)" /></p>
+\<img src="[https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=25&duration=3000&pause=1000&color=8A2BE2&center=true&vCenter=true&width=850&lines=Building+Real-World+Web+Applications;React+Developer;JavaScript+%26+Modern+Web+Technologies;Learning+Backend+Development;Turning+Ideas+Into+Interactive+Experiences;Always+Learning+%26+Building](https://readme-typing-svg.herokuapp.com?font=Poppins\&weight=600\&size=25\&duration=3000\&pause=1000\&color=8A2BE2\&center=true\&vCenter=true\&width=850\&lines=Building+Real-World+Web+Applications;React+Developer;JavaScript+%26+Modern+Web+Technologies;Learning+Backend+Development;Turning+Ideas+Into+Interactive+Experiences;Always+Learning+%26+Building)" />
+
+\<p>   \<img src="[https://komarev.com/ghpvc/?username=chandrimabarua&label=Profile+Views&color=8A2BE2&style=for-the-badge](https://komarev.com/ghpvc/?username=chandrimabarua\&label=Profile+Views\&color=8A2BE2\&style=for-the-badge)" />   \<img src="[https://img.shields.io/github/followers/chandrimabarua?style=for-the-badge&color=8A2BE2&label=Followers](https://img.shields.io/github/followers/chandrimabarua?style=for-the-badge\&color=8A2BE2\&label=Followers)" />   \<img src="[https://img.shields.io/github/stars/chandrimabarua?style=for-the-badge&color=8A2BE2&label=Stars](https://img.shields.io/github/stars/chandrimabarua?style=for-the-badge\&color=8A2BE2\&label=Stars)" /> \</p>
+
+\</div>
 
 ---
 
-👩‍💻 About Me
+## 👩‍💻 About Me
 
-I'm a **Diploma student in Computer Science Technology** at Bangladesh Sweden Polytechnic Institute (BSPI), passionate about building modern, responsive, and user-friendly web applications.
+I'm a **Diploma student in Computer Science Technology** and a **React Developer** passionate about building modern, responsive, and user-friendly web applications.
 
-My journey started with Front-End Development, where I developed a strong foundation in HTML, CSS, JavaScript, and React.js. I've also completed learning React Authentication and building applications with protected routes.
+I've moved from learning the fundamentals of web development to building **real-world applications with React.js**. I've also completed learning React Authentication, including authentication flows and protected routes.
 
-Currently, I'm taking my next step into **Backend Development**, learning Node.js and exploring database fundamentals as I work toward becoming a Full-Stack Developer.
+Now, I'm taking my next step into **Backend Development**. I'm just getting started with backend technologies and exploring how the server side of web applications works.
 
-- 🎓 Diploma in Computer Science Technology at BSPI
-- 💻 Focused on Front-End Development
+My goal is to combine my Front-End experience with Backend Development knowledge and gradually grow into a Full-Stack Developer.
+
+- 🎓 Diploma in Computer Science Technology
+- 💻 Front-End Developer
 - ⚛️ React.js Developer
-- 🔐 Completed React Authentication
-- 🌱 Currently learning Backend Development with Node.js
+- 🧠 Strong foundation in JavaScript (ES6+)
+- 🌐 Experience working with REST APIs and dynamic data
+- 🔐 Completed React Authentication & Protected Routes
+- 🌱 Just started learning Backend Development
 - 🚀 Working toward Full-Stack / MERN Development
-- 🎨 Interested in clean UI/UX and creative web experiences
-- 📱 Social Media Manager at BSPI Computer Club
+- 🎨 Passionate about clean UI/UX and modern web experiences
 
 ---
 
-🧰 Tech Stack
+## 🧰 Tech Stack
 
-Front-End Development
+### Front-End Development
 
-<p>
-&#x20;<img src="[https://skillicons.dev/icons?i=html,css,js,tailwind,react,vite](https://skillicons.dev/icons?i=html,css,js,tailwind,react,vite)" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,tailwind,react,vite](https://skillicons.dev/icons?i=html,css,js,tailwind,react,vite)" />
+\</p>
 
-Backend Development
+### Backend Development
 
-<p>
-&#x20;<img src="[https://skillicons.dev/icons?i=nodejs](https://skillicons.dev/icons?i=nodejs)" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs](https://skillicons.dev/icons?i=nodejs)" />
+\</p>
 
-<p><i>Currently learning Node.js and exploring database fundamentals.</i></p>
+\<sub>Currently at the beginning of my Backend Development journey.\</sub>
 
-Tools & Development Environment
+### Tools & Workflow
 
-<p>
-&#x20; <img src="[https://skillicons.dev/icons?i=git,github,vscode,figma,npm,netlify](https://skillicons.dev/icons?i=git,github,vscode,figma,npm,netlify)" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma,npm,netlify](https://skillicons.dev/icons?i=git,github,vscode,figma,npm,netlify)" />
+\</p>
 
-Core Concepts
+### Core Skills
 
-`Responsive Design` · `ES6+` · `DOM Manipulation` · `REST APIs` · `Fetch API` · `JSON` · `Local Storage` · `React Components` · `React Router` · `Authentication` · `Protected Routes`
-
----
-🌱 Current Learning Journey
-
-I'm continuously improving my development skills by building practical projects and exploring new technologies.
-
-| Area                   | Progress           |
-| ---------------------- | ------------------ |
-| HTML & CSS             | Learned            |
-| Tailwind CSS           | Learned            |
-| JavaScript (ES6+)      | Learned            |
-| DOM Manipulation       | Learned            |
-| React.js               | Learned            |
-| React Authentication   | Completed          |
-| React Router           | Practiced          |
-| Backend Development    | Currently Learning |
-| Node.js                | Currently Learning |
-| Database Fundamentals  | Exploring          |
-| Full-Stack Development | Future Goal        |
-| MERN Stack             | Future Goal        |
-
-🎯 Current Focus
-
-- Understanding Backend Development fundamentals
-- Learning Node.js and server-side JavaScript
-- Understanding how servers and APIs work
-- Exploring database fundamentals
-- Understanding client-server communication
-- Connecting Front-End applications with Backend services
-- Building practical full-stack applications
+`Responsive Design` · `DOM Manipulation` · `ES6+` · `REST API` · `Fetch API` · `JSON` · `Local Storage` · `Component-Based Development` · `React Router` · `Authentication` · `Protected Routes`
 
 ---
 
-🚀 Featured Projects
+## 🚀 What I'm Working On
 
-💼 Job Tracker — Job Application Dashboard
+### React Development & Backend Learning
 
-A React-based dashboard designed to help job seekers organize and manage their job applications, interviews, and offers in one place.
+I'm focused on strengthening my React knowledge while gradually exploring Backend Development.
 
-**Highlights:**
+**React & Front-End:**
 
-- Application management board
-- Interview calendar
-- Analytics dashboard
-- Component-based architecture
-- React Router navigation
-- Responsive user interface
+- ⚛️ Building reusable React components
+- 🧩 Creating scalable UI structures
+- 🔄 Working with dynamic data and REST APIs
+- 🔐 Implementing authentication & protected routes
+- 🔎 Developing search and filtering functionality
+- 📊 Building interactive dashboard interfaces
+- 📱 Creating responsive web applications
+- 🎨 Improving UI/UX and user experience
 
-Built to move beyond tutorial-based projects and gain practical experience creating real-world React applications.
+**Backend Development:**
 
-🏠 Nestora — Real Estate Platform
+- 🌱 Getting started with Backend Development
+- 🖥️ Exploring server-side JavaScript
+- 🔌 Understanding how servers and APIs work
+- 🗄️ Beginning to explore database fundamentals
+- 🔄 Learning how Front-End and Backend communicate
 
-A modern real estate platform with interactive property listings and user-focused features.
+---
 
-**Highlights:**
+## 🌟 Featured Projects
+
+### 🏠 Nestora — Real Estate Platform
+
+A modern and responsive real estate platform featuring:
 
 - Property listings
 - Search functionality
 - Authentication
-- Favorites system
+- Favorites
 - User dashboards
-- Responsive UI
+- Responsive interface
+- Modern property-focused UI
 
-🔗 [View Repository](https://github.com/chandrimabarua/Project-Nestora-real-estate)
-
-🌱 Planet Festival
-
-A responsive tree-planting platform that uses dynamic API data.
-
-**Highlights:**
-
-- Dynamic API integration
-- Category filtering
-- Cart functionality
-- Responsive design
-- Modern eco-friendly UI
-
-🔗 [View Repository](https://github.com/chandrimabarua/Planet-festival)
-
-### 🛒 Smart Cart Manager
-
-A JavaScript shopping cart application focused on product management and browser storage.
-
-**Highlights:**
-
-- Shopping cart functionality
-- Product management
-- Local Storage integration
-
-🔗 [View Repository](https://github.com/chandrimabarua/smart-cart-manager-local-storage)
-
-📚 Modern Learn English
-
-An interactive vocabulary learning application built using HTML, Tailwind CSS v4, DaisyUI, and JavaScript.
-
-**Highlights:**
-
-- Vocabulary learning
-- Text-to-Speech pronunciation
-- Interactive interface
-- Responsive layout
-
-🔗 [View Repository](https://github.com/chandrimabarua/Modern-LearnEnglish)
+🔗 [**View Repository →**](https://github.com/chandrimabarua/Project-Nestora-real-estate)
 
 ---
 
-📂 More Projects
+### 🌱 Planet Festival
 
-I've also created several smaller projects while strengthening my JavaScript, DOM manipulation, and UI development skills.
+A responsive tree-planting platform using dynamic API data.
+
+**Features:**
+
+- 🌳 Dynamic API data
+- 🔎 Category filtering
+- 🛒 Cart functionality
+- 📱 Responsive design
+- ✨ Modern eco-friendly UI
+
+🔗 [**View Repository →**](https://github.com/chandrimabarua/Planet-festival)
+
+---
+
+### 🛒 Smart Cart Manager
+
+A JavaScript-based shopping cart application focused on product management and **Local Storage** functionality.
+
+🔗 [**View Repository →**](https://github.com/chandrimabarua/smart-cart-manager-local-storage)
+
+---
+
+### 📚 Modern Learn English
+
+An interactive English vocabulary learning application built with **HTML, Tailwind CSS v4, DaisyUI, and JavaScript**.
+
+**Features:**
+
+- 📖 Vocabulary learning
+- 🔊 Text-to-Speech pronunciation
+- 🎨 Modern interactive UI
+- 📱 Responsive design
+
+🔗 [**View Repository →**](https://github.com/chandrimabarua/Modern-LearnEnglish)
+
+---
+
+## 📂 More Projects
+
+I've also built several projects while strengthening my JavaScript, DOM manipulation, responsive design, and problem-solving skills.
+
+### JavaScript & Front-End Projects
 
 - 📝 Modern Todo List
 - ⌚ Smart Watch UI
@@ -172,29 +162,23 @@ I've also created several smaller projects while strengthening my JavaScript, DO
 - 🔢 Guess The Number
 - 📊 DevBoard Task Dashboard
 - 🌐 Webflow Landing Page
+- 🌸 Flowers Website
+- 🏗️ Architects Website
 - 🚨 Emergency Hotline
 
-🔗 [Explore All My Repositories](https://github.com/chandrimabarua?tab=repositories)
+👉 [**Explore All Repositories →**](https://github.com/chandrimabarua?tab=repositories)
 
 ---
 
-📊 GitHub Statistics
+## 📈 GitHub Activity
 
-<p align="center"><img height="170" src="[https://github-readme-stats.vercel.app/api?username=chandrimabarua&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=chandrimabarua\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" /><img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=chandrimabarua&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=chandrimabarua\&layout=compact\&theme=tokyonight\&hide_border=true)" /></p>
+### 🔥 Contribution Streak
 
-<p align="center"><img src="[https://streak-stats.demolab.com?user=chandrimabarua&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=chandrimabarua\&theme=tokyonight\&hide_border=true)" /> </p>
-
----
-
-🐍 Contribution Activity
-
-<p align="center">
-&#x20; <img src="[https://raw.githubusercontent.com/chandrimabarua/chandrimabarua/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/chandrimabarua/chandrimabarua/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake" />
-</p>
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=chandrimabarua&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=chandrimabarua\&theme=tokyonight\&hide_border=true)" /> \</p>
 
 ---
 
-🛣️ My Development Roadmap
+## 🎯 My Development Journey
 
 ```text
 HTML & CSS
@@ -203,15 +187,17 @@ Tailwind CSS
     ↓
 JavaScript (ES6+)
     ↓
-DOM Manipulation & APIs
+DOM Manipulation
+    ↓
+Async JavaScript & APIs
     ↓
 React.js
     ↓
-React Authentication
+React Authentication  ✓ Completed
+    ↓
+Real-World React Projects
     ↓
 Backend Development  ← Currently Learning
-    ↓
-Node.js & Databases
     ↓
 Full-Stack Development
     ↓
@@ -220,16 +206,40 @@ MERN Stack
 
 ---
 
-🤝 Connect With Me
+## 🤝 Connect With Me
 
-I'm always open to connecting with developers, collaborating on projects, sharing ideas, and learning from the developer community.
+I'm always open to connecting with developers, collaborating on projects, learning from the community, and exploring new opportunities.
 
-<p align="center"><a href="mailto\:chandrima.bspi.cc\@gmail.com"><img src="[https://img.shields.io/badge/Email-8A2BE2?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-8A2BE2?style=for-the-badge\&logo=gmail\&logoColor=white)" /></a><a href="[https://www.linkedin.com/in/chandrima-barua/](https://www.linkedin.com/in/chandrima-barua/)"><img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /></a><a href="[https://github.com/chandrimabarua](https://github.com/chandrimabarua)"><img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /></a></p>
+\<div align="center">
+
+\<a href="mailto\:chandrima.bspi.cc\@gmail.com">   \<img src="[https://img.shields.io/badge/Email-chandrima.bspi.cc%40gmail.com-8A2BE2?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-chandrima.bspi.cc%40gmail.com-8A2BE2?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
+
+\<a href="[https://www.linkedin.com/in/chandrima-barua/](https://www.linkedin.com/in/chandrima-barua/)">
+&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-Chandrima%20Barua%20Joty-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Chandrima%20Barua%20Joty-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+\</a>
+
+\<a href="[https://github.com/chandrimabarua](https://github.com/chandrimabarua)">
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-chandrimabarua-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-chandrimabarua-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
+
+\</div>
 
 ---
 
-💭 My Mindset
+## 💭 My Mindset
 
-> "Great developers are not built overnight. They are built through curiosity, consistency, and the courage to keep learning."
+> **"A little better than yesterday. Creating with purpose, growing with every step."**
 
-<p align="center"><b>Learn · Build · Improve · Repeat</b>   <br/><br/>   Thanks for visiting my profile! 💜</p>
+---
+
+\<div align="center">
+
+### Thanks for visiting my profile! 💜
+
+**Code • Learn • Build • Grow**
+
+\<br/>
+
+\<img src="[https://raw.githubusercontent.com/chandrimabarua/chandrimabarua/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/chandrimabarua/chandrimabarua/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake" />
+
+\</div>
